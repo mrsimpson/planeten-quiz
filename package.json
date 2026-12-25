@@ -9,8 +9,8 @@
     "prepare": "lernapps hooks"
   },
   "devDependencies": {
-    "@lernapps/app-templates": "github:lernapps/app-templates#5799517f88beb74864f2a41da6f609af3b56d25a",
-    "@lernapps/tooling": "github:lernapps/tooling#df005ee5770f3619cfd6bef9db444afa4a83ac7d",
+    "@lernapps/app-templates": "github:lernapps/app-templates#c213a850a14defc3b4f3f1e3de09e3c5e94de436",
+    "@lernapps/tooling": "github:lernapps/tooling#e4f9ca07e2eead871f4b649fc73e08474699ccca",
     "vite-plus": "1.0.0"
   },
   "overrides": {
